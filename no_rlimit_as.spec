@@ -1,5 +1,5 @@
 Name:           no_rlimit_as
-Version:        0.1.1
+Version:        0.1.2
 Release:        1
 Summary:        Shared library that can be preloaded to disable setrlimit(RLIMIT_AS).
 
