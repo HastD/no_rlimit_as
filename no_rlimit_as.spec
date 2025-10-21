@@ -1,5 +1,5 @@
 Name:           no_rlimit_as
-Version:        0.1.2
+Version:        0.1.3
 Release:        1
 Summary:        Shared library that can be preloaded to disable setrlimit(RLIMIT_AS).
 
@@ -30,8 +30,10 @@ The Linux-specific function `prlimit` and the variants `setrlimit64` and
 %postun -p /usr/bin/ldconfig
 
 %files
-%{_libdir}/lib%{name}.so
+%attr(4644, -, -) %{_libdir}/lib%{name}.so
 
 %changelog
+* Tue Oct 21 2025 Daniel Hast <hast.daniel@protonmail.com> v0.1.3
+  - Set setuid bit on library so it can be preloaded by setuid executables.
 * Sun Oct 19 2025 Daniel Hast <hast.daniel@protonmail.com> v0.1.1
   - Initial RPM release.
