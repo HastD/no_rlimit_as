@@ -1,4 +1,4 @@
-project('no_rlimit_as', 'c', license: 'MIT', version: '0.1.2')
+project('no_rlimit_as', 'c', license: 'MIT', version: '0.1.3')
 shared_library(
   'no_rlimit_as',
   'no_rlimit_as.c',
